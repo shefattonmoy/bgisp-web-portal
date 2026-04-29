@@ -1,0 +1,12 @@
+export { default as Dashboard } from './Dashboard';
+export { default as DashboardPage } from './DashboardPage';
+export { default as RegistrationByAdmin } from './RegistrationByAdmin';
+export { default as UserControlPage } from './UserControl';
+export { default as MapLayerList } from './MapLayerList';
+export { default as EntryOrganization } from './EntryOrganization';
+export { default as EntryTechnicalCommittee } from './EntryTechnicalCommittee';
+export { default as EntryExecutiveCommittee } from './EntryExecutiveCommittee';
+export { default as EntryFocalPerson } from './EntryFocalPerson';
+export { default as EntryGallery } from './EntryGallery';
+export { default as EntryMetadata } from './EntryMetadata';
+export { default as EntryDataViewer } from './EntryDataViewer';

@@ -1,0 +1,279 @@
+/* Add these styles to your App.css or HomePage.css */
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Left Content Styles */
+/*
+.left-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+ 
+.hero-section {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+    line-height: 1.2;
+}
+
+.text-gradient {
+    background: linear-gradient(45deg, #3498db, #2ecc71);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #34495e;
+    margin-bottom: 2rem;
+} */
+
+/* Thumbnail Buttons */
+.thumbnail-buttons {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.thumbnail-button {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-height: 120px;
+}
+
+.thumbnail-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.correction-button {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+}
+
+.correction-button:hover {
+    background: linear-gradient(135deg, #2980b9, #3498db);
+}
+
+.report-button {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: white;
+}
+
+.report-button:hover {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+}
+
+.thumbnail-icon {
+    margin-bottom: 0.8rem;
+    background: rgba(255, 255, 255, 0.2);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.thumbnail-button:hover .thumbnail-icon {
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.thumbnail-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Right Content - Table Styles */
+.right-content {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.statistics-table-container {
+    padding: 2rem;
+}
+
+.table-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 3px solid #3498db;
+    text-align: center;
+    font-family: 'NikoshBan', 'Segoe UI', sans-serif;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+}
+
+.statistics-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'NikoshBan', 'Segoe UI', sans-serif;
+    font-size: 1rem;
+}
+
+.statistics-table thead {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.statistics-table th {
+    padding: 1rem;
+    text-align: center;
+    color: white;
+    font-weight: 600;
+    font-size: 1.05rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.statistics-table th:last-child {
+    border-right: none;
+}
+
+.statistics-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.statistics-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.statistics-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.row-even {
+    background-color: #f0f8ff;
+}
+
+.row-odd {
+    background-color: #e8f4f8;
+}
+
+.statistics-table td:first-child {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .thumbnail-buttons {
+        flex-direction: column;
+    }
+    
+    .thumbnail-button {
+        min-height: 100px;
+    }
+}
+
+@media (max-width: 768px) {
+    .content-grid {
+        padding: 1rem;
+    }
+    
+    .hero-section,
+    .statistics-table-container {
+        padding: 1.5rem;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .table-title {
+        font-size: 1.5rem;
+    }
+    
+    .statistics-table th,
+    .statistics-table td {
+        padding: 0.75rem 0.5rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Animation for table rows */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.statistics-table tbody tr {
+    animation: fadeIn 0.5s ease-out;
+    animation-fill-mode: both;
+}
+
+.statistics-table tbody tr:nth-child(1) { animation-delay: 0.1s; }
+.statistics-table tbody tr:nth-child(2) { animation-delay: 0.2s; }
+.statistics-table tbody tr:nth-child(3) { animation-delay: 0.3s; }
+.statistics-table tbody tr:nth-child(4) { animation-delay: 0.4s; }
+.statistics-table tbody tr:nth-child(5) { animation-delay: 0.5s; }
+.statistics-table tbody tr:nth-child(6) { animation-delay: 0.6s; }
+.statistics-table tbody tr:nth-child(7) { animation-delay: 0.7s; }
+.statistics-table tbody tr:nth-child(8) { animation-delay: 0.8s; }

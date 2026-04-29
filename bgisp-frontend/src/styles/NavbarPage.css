@@ -1,0 +1,70 @@
+/* Custom styles for the organization cards */
+.bg-card {
+  background: linear-gradient(to right, #056e6e, #51bdbd);
+}
+
+.text-teal {
+  color: #008080 !important;
+}
+
+.btn-teal {
+  background-color: #008080;
+  border-color: #008080;
+  color: white;
+}
+
+.btn-teal:hover {
+  background-color: #006666;
+  border-color: #006666;
+  color: white;
+}
+
+.btn-outline-teal {
+  color: #008080;
+  border-color: #008080;
+}
+
+.btn-outline-teal:hover {
+  background-color: #008080;
+  color: white;
+}
+
+.organization-card-body {
+  scrollbar-width: thin;
+  scrollbar-color: #008080 #f1f1f1;
+}
+
+.organization-card-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.organization-card-body::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.organization-card-body::-webkit-scrollbar-thumb {
+  background-color: #008080;
+  border-radius: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .organization-card-body {
+    max-height: 50vh !important;
+  }
+  
+  .card-img-left {
+    width: 100px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .list-view .card {
+    flex-direction: column !important;
+  }
+  
+  .card-img-left {
+    width: 100% !important;
+    height: 200px !important;
+  }
+}

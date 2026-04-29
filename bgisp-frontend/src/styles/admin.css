@@ -1,0 +1,66 @@
+
+
+.content {
+  width: 100%;
+  max-width: 100%;
+}
+
+.sidebar-label {
+    color: #ffffff !important;
+}
+
+
+.transition-all {
+  transition-property: all;
+}
+
+.duration-300 {
+  transition-duration: 300ms;
+}
+
+.ease-in-out {
+  transition-timing-function: ease-in-out;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.transition-transform {
+  transition: transform 0.3s ease;
+}
+
+.nav-treeview {
+  transition: max-height 0.3s ease, opacity 0.2s ease;
+}
+
+
+/* Toggle Button (mobile only) */
+.toggle-button {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1100;
+  display: none;
+  background: #343a40;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    left: -17rem;
+    transition: left 0.3s;
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+}
